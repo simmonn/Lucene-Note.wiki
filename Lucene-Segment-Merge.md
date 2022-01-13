@@ -1,4 +1,4 @@
-Welcome to the Lucene-N## 1、SEGMENT merge（段合并）概述
+## 1、SEGMENT merge（段合并）概述
 
 
 
